@@ -1,11 +1,11 @@
 import React from 'react';
-import { Navbar, Nav, Container, Card, Row, Col, Button } from 'react-bootstrap';
+import { Navbar, Nav, Container, Card, Row, Col, Button, Form } from 'react-bootstrap';
 
 function App() {
   return (
     <>
       <div className="App">
-        {/* Navbar */}
+        {/* ---------------- Navbar Section ---------------- */}
         <Navbar bg="dark" variant="dark" expand="lg">
           <Container>
             <Navbar.Brand href="#">My React-Bootstrap App</Navbar.Brand>
@@ -20,13 +20,13 @@ function App() {
           </Container>
         </Navbar>
 
-        {/* Heading */}
+        {/* ---------------- Heading Section ---------------- */}
         <Container className="mt-5 text-center">
           <h1>Welcome to My App!</h1>
           <p className="text-muted">Check out these cool cards below!</p>
         </Container>
 
-        {/* Cards */}
+        {/* ---------------- Cards Section ---------------- */}
         <Container className="mt-4">
           <Row>
             <Col md={4} className="mb-4">
@@ -75,6 +75,35 @@ function App() {
               </Card>
             </Col>
           </Row>
+        </Container>
+
+        {/* ---------------- Contact Form Section ---------------- */}
+        <Container className="mt-5 mb-5">
+          <h2 className="text-center mb-4">Contact Us</h2>
+          <Form>
+            {/* Name Field */}
+            <Form.Group className="mb-3" controlId="formName">
+              <Form.Label>Name</Form.Label>
+              <Form.Control type="text" placeholder="Enter your name" />
+            </Form.Group>
+
+            {/* Email Field */}
+            <Form.Group className="mb-3" controlId="formEmail">
+              <Form.Label>Email address</Form.Label>
+              <Form.Control type="email" placeholder="Enter your email" />
+            </Form.Group>
+
+            {/* Message Field */}
+            <Form.Group className="mb-3" controlId="formMessage">
+              <Form.Label>Message</Form.Label>
+              <Form.Control as="textarea" rows={3} placeholder="Your message..." />
+            </Form.Group>
+
+            {/* Submit Button */}
+            <Button variant="primary" type="submit">
+              Submit
+            </Button>
+          </Form>
         </Container>
       </div>
     </>
